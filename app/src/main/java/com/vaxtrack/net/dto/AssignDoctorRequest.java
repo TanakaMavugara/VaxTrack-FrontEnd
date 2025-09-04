@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class AssignDoctorRequest { public Long bookingId; public Long doctorId; }

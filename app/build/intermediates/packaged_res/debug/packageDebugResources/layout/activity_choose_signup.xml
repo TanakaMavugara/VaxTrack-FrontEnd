@@ -1,0 +1,109 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FB"
+    android:padding="16dp">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+    <!-- App Logo -->
+    <ImageView
+        android:id="@+id/appLogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_vaxtrack_logo"
+        android:contentDescription="@string/app_name"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/registration_type"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/blue"
+        android:layout_marginBottom="24dp" />
+
+
+
+
+    <Button
+        android:layout_marginTop="80dp"
+        android:id="@+id/btnParent"
+        android:text="Sign up as Parent"
+        android:textSize="16sp"
+        android:backgroundTint="@color/blue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"
+        android:padding="14dp"
+        android:background="@drawable/rounded_button"/>
+
+    <!-- Divider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/or"
+        android:textColor="@color/gray"
+        android:layout_marginBottom="12dp" />
+
+    <Button android:id="@+id/btnClinic"
+        android:text="Sign up as Clinic"
+        android:backgroundTint="@color/hollywood"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"
+        android:padding="14dp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginTop="12dp"/>
+    <!-- Divider -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/or"
+        android:textColor="@color/gray"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Sign Up -->
+    <TextView
+        android:id="@+id/btnSignIn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Already_have_account_sign_in"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Social Login Buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/facebookLogin"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/facebook_todo"
+            android:src="@drawable/ic_facebook"
+            android:layout_margin="8dp" />
+
+        <ImageView
+            android:id="@+id/googleLogin"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/todo"
+            android:src="@drawable/ic_google"
+            android:layout_margin="8dp" />
+    </LinearLayout>
+</LinearLayout>
+    </ScrollView>

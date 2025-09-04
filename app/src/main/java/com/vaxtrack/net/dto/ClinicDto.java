@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class ClinicDto { public Long id; public String name; public String address; public String location; public String phoneNumber; public java.util.List<Long> doctorIds; public String username; public String password; }

@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class LoginResponse { public String token; public String role; }

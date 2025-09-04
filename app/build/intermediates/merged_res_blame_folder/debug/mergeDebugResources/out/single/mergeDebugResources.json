@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_bookings.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_bookings.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_item_background.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\item_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_choose_signup.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_choose_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_action_result.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_action_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_doctor_bookings.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_doctor_bookings.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_parent_signup.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_booking_card_bg.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\booking_card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_parent_dashboard.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_add_child.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_add_child.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_book_vaccine.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_book_vaccine.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_assign_booking.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_assign_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_clinic_dashboard.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_clinic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_children.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_children.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_vaxtrack_logo.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_vaxtrack_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_username.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_username.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_add_doctor.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_add_doctor.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_children_list.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_children_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_add_child.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_add_child.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_google.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_google.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_parent_bookings.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_bookings.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_book_vaccine.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_book_vaccine.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_rounded_button.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\rounded_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_facebook.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_facebook.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_password.png.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_password.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_doctor_dashboard.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_doctor_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\layout_activity_clinic_signup.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_clinic_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_rounded_edittext.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\rounded_edittext.xml"
+    },
+    {
+        "merged": "com.vaxtrack.app-debug-32:/drawable_ic_vaxtrack_logo.png.flat",
+        "source": "com.vaxtrack.app-main-34:/drawable/ic_vaxtrack_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\anim_scale_up.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\anim\\scale_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-debug-32:\\drawable_ic_success_tick.xml.flat",
+        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\drawable\\ic_success_tick.xml"
+    }
+]

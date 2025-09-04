@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class ChildResponse { public String message; public Long id; public String firstName; public String lastName; public String dateOfBirth; public String gender; public Long parentId; }

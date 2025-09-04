@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class VaccineBooking { public Long id; public Long childId; public Long parentId; public Long clinicId; public Long doctorId; public String date; public String vaccineType; public String status; }

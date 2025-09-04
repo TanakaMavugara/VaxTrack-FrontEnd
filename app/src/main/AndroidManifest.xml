@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.vaxtrack">
+
+    <!-- Permission to access internet -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:label="VaxTrack"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VaxTrack"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- Auth screens -->
+        <activity android:name=".auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".auth.ChooseSignupActivity" />
+        <activity android:name=".auth.ParentSignupActivity" />
+        <activity android:name=".auth.ClinicSignupActivity" />
+
+        <!-- Parent screens -->
+        <activity android:name=".parent.ParentDashboardActivity" />
+        <activity android:name=".parent.AddChildActivity" />
+        <activity android:name=".parent.BookVaccineActivity" />
+        <activity android:name=".parent.ChildrenListActivity" />
+        <activity android:name=".parent.ParentBookingsActivity" />
+
+        <!-- Clinic screens -->
+        <activity android:name=".clinic.ClinicDashboardActivity" />
+        <activity android:name=".clinic.AddDoctorActivity" />
+        <activity android:name=".clinic.AssignBookingActivity" />
+
+        <!-- Doctor screens -->
+        <activity android:name=".doctor.DoctorDashboardActivity" />
+        <activity android:name=".doctor.DoctorBookingsActivity" />
+
+        <!-- Common screens -->
+        <activity android:name=".common.ActionResultActivity" />
+
+    </application>
+
+</manifest>

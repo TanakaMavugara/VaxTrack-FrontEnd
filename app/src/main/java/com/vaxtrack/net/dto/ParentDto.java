@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; import java.util.List; public class ParentDto { public Long id; public String firstName; public String lastName; public String email; public String phoneNumber; public java.util.List<Long> childrenIds; public String username; public String password; }

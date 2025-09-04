@@ -1,0 +1,22 @@
+<resources><string name="app_name">VaxTrack</string>
+    <string name="welcome">Welcome!</string>
+    <string name="registration_type">Choose Sign In Method</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="or">Or</string>
+    <string name="don_t_have_an_account_sign_up">Don’t Have An Account? Sign Up</string>
+    <string name="Already_have_account_sign_in">Already Have An Account? Sign In</string>
+    <string name="todo">TODO</string>
+    <string name="facebook_todo">TODO</string>
+    <string name="parent_registration">Parent Registration</string>
+    <string name="clinic_registration">Clinic Registration</string>
+    <string name="child_registration">Child Registration</string>
+    <string name="book_vaccine">Book Child Vaccine</string>
+    <string name="assign_vaccine">Assign Vaccines</string>
+    <string name="doctor_registration">Doctor Registration</string>
+    <string name="passwordf">Password</string>
+    <string name="bookings">Bookings</string>
+    <string name="doctor_bookings">Doctor Bookings</string>
+</resources>

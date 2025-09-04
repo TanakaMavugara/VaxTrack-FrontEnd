@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class SimpleMessage { public String message; }

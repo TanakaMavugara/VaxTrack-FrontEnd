@@ -1,0 +1,1 @@
+package com.vaxtrack.net.dto; public class RegistrationResponse { public String message; public Long id; public String firstName; public String lastName; public String email; public String phoneNumber; public String username; }
