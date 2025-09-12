@@ -45,7 +45,7 @@ public interface ApiService {
 
     // ✅ Fixed endpoint for doctor details
     @GET("api/doctors/{id}")
-    Call<Doctor> getDoctorById(@Path("id") Long doctorId);
+    Call<com.vaxtrack.models.DoctorResponse> getDoctorById(@Path("id") Long doctorId);
     @GET("api/doctors/bookings")
     Call<List<VaccineBooking>> getDoctorBookings();
 }

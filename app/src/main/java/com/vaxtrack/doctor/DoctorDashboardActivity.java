@@ -10,7 +10,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.vaxtrack.R;
-import com.vaxtrack.models.Doctor;
+import com.vaxtrack.models.DoctorResponse;
 import com.vaxtrack.net.ApiClient;
 import com.vaxtrack.net.ApiService;
 import com.vaxtrack.net.TokenManager;
@@ -50,7 +50,7 @@ public class DoctorDashboardActivity extends AppCompatActivity {
             Toast.makeText(this, "Doctor ID not found in session", Toast.LENGTH_SHORT).show();
         }
 
-        // Button click
+        // Button click → open bookings screen
         btnBookings.setOnClickListener(v ->
                 startActivity(new Intent(this, DoctorBookingsActivity.class))
         );
@@ -58,13 +58,13 @@ public class DoctorDashboardActivity extends AppCompatActivity {
 
     private void loadDoctorDetails(Long doctorId) {
         ApiService api = ApiClient.getClient(this).create(ApiService.class);
-        Call<Doctor> call = api.getDoctorById(doctorId);
+        Call<DoctorResponse> call = api.getDoctorById(doctorId);
 
-        call.enqueue(new Callback<Doctor>() {
+        call.enqueue(new Callback<DoctorResponse>() {
             @Override
-            public void onResponse(Call<Doctor> call, Response<Doctor> response) {
+            public void onResponse(Call<DoctorResponse> call, Response<DoctorResponse> response) {
                 if (response.isSuccessful() && response.body() != null) {
-                    Doctor doctor = response.body();
+                    DoctorResponse doctor = response.body();
                     txtName.setText(doctor.firstName + " " + doctor.lastName);
                     txtSpec.setText("Specialization: " + doctor.specialization);
                     txtEmail.setText("Email: " + doctor.email);
@@ -75,7 +75,7 @@ public class DoctorDashboardActivity extends AppCompatActivity {
             }
 
             @Override
-            public void onFailure(Call<Doctor> call, Throwable t) {
+            public void onFailure(Call<DoctorResponse> call, Throwable t) {
                 Toast.makeText(DoctorDashboardActivity.this, "Error: " + t.getMessage(), Toast.LENGTH_SHORT).show();
             }
         });
