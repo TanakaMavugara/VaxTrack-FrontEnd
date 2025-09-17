@@ -75,15 +75,12 @@
 
     <!-- Bookings Button -->
     <Button
+        android:backgroundTint="@color/blue"
         android:id="@+id/btnBookings"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
-        android:text="My Bookings"
-        android:textSize="16sp"
-        android:textColor="@android:color/white"
-        android:background="@drawable/rounded_button"
-        android:padding="14dp" />
+        android:text="My Bookings" />
 
     <!-- Footer -->
     <LinearLayout

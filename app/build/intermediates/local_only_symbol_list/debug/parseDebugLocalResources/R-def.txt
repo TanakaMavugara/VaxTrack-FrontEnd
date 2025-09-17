@@ -22,6 +22,8 @@ drawable ic_success_tick
 drawable ic_username
 drawable ic_vaxtrack_logo
 drawable item_background
+drawable round_key_24
+drawable round_person_24
 drawable rounded_button
 drawable rounded_edittext
 id appLogo

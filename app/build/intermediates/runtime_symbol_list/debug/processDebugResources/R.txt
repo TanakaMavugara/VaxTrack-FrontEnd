@@ -3110,6 +3110,8 @@ int drawable notification_template_icon_bg 0x7f0700e9
 int drawable notification_template_icon_low_bg 0x7f0700ea
 int drawable notification_tile_bg 0x7f0700eb
 int drawable notify_panel_notification_icon_bg 0x7f0700ec
+int drawable round_key_24 0x7f0700f2
+int drawable round_person_24 0x7f0700f3
 int drawable rounded_button 0x7f0700ed
 int drawable rounded_edittext 0x7f0700ee
 int drawable test_level_drawable 0x7f0700ef

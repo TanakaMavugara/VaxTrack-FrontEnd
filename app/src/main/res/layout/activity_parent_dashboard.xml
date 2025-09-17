@@ -80,7 +80,7 @@
                 android:id="@+id/btnAddChild"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:src="@drawable/ic_add_child" />
+                android:src="@drawable/outline_add_circle_24" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -104,7 +104,7 @@
                 android:id="@+id/btnBook"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:src="@drawable/ic_book_vaccine" />
+                android:src="@drawable/outline_vaccines_24" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -128,7 +128,7 @@
                 android:id="@+id/btnChildren"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:src="@drawable/ic_children" />
+                android:src="@drawable/baseline_people_alt_24" />
 
             <TextView
                 android:layout_width="wrap_content"

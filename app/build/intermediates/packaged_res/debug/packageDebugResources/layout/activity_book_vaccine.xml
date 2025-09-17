@@ -50,7 +50,7 @@
         android:layout_height="wrap_content">
         <AutoCompleteTextView
             android:inputType="none"
-            android:hint="Child Id"
+            android:hint="0Child Id"
             android:id="@+id/autoComplete"
             android:layout_width="match_parent"
             android:layout_height="match_parent">
