@@ -1,66 +1,66 @@
 [
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_choose_signup.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_choose_signup.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_add_child.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_add_child.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_assign_booking.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_assign_booking.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_assign_booking.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_assign_booking.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_parent_dashboard.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_dashboard.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_parent_signup.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_parent_signup.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_clinic_signup.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_clinic_signup.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_doctor_dashboard.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_doctor_dashboard.xml"
     },
     {
-        "merged": "com.vaxtrack.app-mergeDebugResources-31:/layout/activity_book_vaccine.xml",
-        "source": "com.vaxtrack.app-main-34:/layout/activity_book_vaccine.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_parent_dashboard.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_parent_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_doctor_dashboard.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_doctor_dashboard.xml"
+        "merged": "com.vaxtrack.app-mergeDebugResources-31:/layout/activity_login.xml",
+        "source": "com.vaxtrack.app-main-34:/layout/activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_add_doctor.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_add_doctor.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_add_doctor.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_add_doctor.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_parent_signup.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_signup.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_action_result.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_action_result.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_children_list.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_children_list.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_doctor_bookings.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_doctor_bookings.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_add_child.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_add_child.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_clinic_dashboard.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_clinic_dashboard.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_login.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_login.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_parent_bookings.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_parent_bookings.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_doctor_bookings.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_doctor_bookings.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_choose_signup.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_choose_signup.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_parent_bookings.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_parent_bookings.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_clinic_signup.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_clinic_signup.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_action_result.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_action_result.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_children_list.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_children_list.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_book_vaccine.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_book_vaccine.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_book_vaccine.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_book_vaccine.xml"
     },
     {
-        "merged": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-mergeDebugResources-31:\\layout\\activity_clinic_dashboard.xml",
-        "source": "C:\\Users\\tanaka.mavugara\\.gradle\\daemon\\8.7\\com.vaxtrack.app-main-34:\\layout\\activity_clinic_dashboard.xml"
+        "merged": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-mergeDebugResources-31:/layout/activity_login.xml",
+        "source": "/Users/ngonimapfumo/.gradle/daemon/8.7/com.vaxtrack.app-main-34:/layout/activity_login.xml"
     }
 ]
